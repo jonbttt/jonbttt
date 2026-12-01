@@ -19,9 +19,9 @@
 <!-- LIVE:START -->
 <img src="assets/stats.svg" width="100%" alt="GitHub stats">
 
-<a href="https://github.com/sched-ext/scx/pull/3998"><img src="assets/pr-1.svg" width="100%" alt="sched-ext/scx #3998: scx_lavd: Limit test_top_level_has_all_cpus to the host's CPU IDs"></a>
-<a href="https://patchwork.kernel.org/project/netdevbpf/patch/20261111-bpftool-cgroup-tree-enoent-v1-1-f3bfcddb4f3d@gmail.com/"><img src="assets/pr-2.svg" width="100%" alt="kernel/bpf-next v1: bpftool: Skip cgroups removed during cgroup tree walk"></a>
-<a href="https://patchwork.kernel.org/project/netdevbpf/patch/20261106-dpath-memfd-v2-1-1dc0799b4aa6@gmail.com/"><img src="assets/pr-3.svg" width="100%" alt="kernel/bpf v2: selftests/bpf: Fix d_path check_mem_access and drop CHECK() (2 patches)"></a>
-<a href="https://github.com/sched-ext/scx/pull/3969"><img src="assets/pr-4.svg" width="100%" alt="sched-ext/scx #3969: scx_utils, scx_lavd: Fix startup panic with offline CPUs"></a>
-<a href="https://patchwork.kernel.org/project/netdevbpf/patch/20261104-local-storage-max-v1-1-c836731bd184@gmail.com/"><img src="assets/pr-5.svg" width="100%" alt="kernel/bpf-next v1: Limit local storage value size to max kmalloc_nolock() allocation (2 patches)"></a>
+<a href="https://github.com/Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire/pull/5"><img src="assets/pr-1.svg" width="100%" alt="Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire #5: Switch sensors to Dryad-style payload and on-device fire alerts"></a>
+<a href="https://github.com/Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire/pull/4"><img src="assets/pr-2.svg" width="100%" alt="Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire #4: Add additional error codes"></a>
+<a href="https://github.com/Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire/pull/2"><img src="assets/pr-3.svg" width="100%" alt="Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire #2: Add location and gateway"></a>
+<a href="https://github.com/Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire/pull/1"><img src="assets/pr-4.svg" width="100%" alt="Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire #1: Revamp frontend"></a>
+<a href="https://github.com/sched-ext/scx/pull/3998"><img src="assets/pr-5.svg" width="100%" alt="sched-ext/scx #3998: scx_lavd: Limit test_top_level_has_all_cpus to the host's CPU IDs"></a>
 <!-- LIVE:END -->
