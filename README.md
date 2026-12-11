@@ -19,9 +19,9 @@
 <!-- LIVE:START -->
 <img src="assets/stats.svg" width="100%" alt="GitHub stats">
 
-<a href="https://patchwork.kernel.org/project/netdevbpf/patch/20261209-bpftool-cgroup-tree-enoent-v2-1-db44ef6becfb@gmail.com/"><img src="assets/pr-1.svg" width="100%" alt="kernel/bpf-next v2: bpftool: Skip cgroups removed during cgroup tree walk"></a>
-<a href="https://github.com/Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire/pull/5"><img src="assets/pr-2.svg" width="100%" alt="Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire #5: Switch sensors to Dryad-style payload and on-device fire alerts"></a>
-<a href="https://github.com/Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire/pull/4"><img src="assets/pr-3.svg" width="100%" alt="Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire #4: Add additional error codes"></a>
-<a href="https://github.com/Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire/pull/2"><img src="assets/pr-4.svg" width="100%" alt="Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire #2: Add location and gateway"></a>
-<a href="https://github.com/Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire/pull/1"><img src="assets/pr-5.svg" width="100%" alt="Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire #1: Revamp frontend"></a>
+<a href="https://patchwork.kernel.org/project/netdevbpf/patch/20261211-vsock-l2-v1-1-762f8b038216@gmail.com/"><img src="assets/pr-1.svg" width="100%" alt="kernel/net v1: vsock/virtio: account TX skbs to the sender’s memcg"></a>
+<a href="https://patchwork.kernel.org/project/netdevbpf/patch/20261209-bpftool-cgroup-tree-enoent-v2-1-db44ef6becfb@gmail.com/"><img src="assets/pr-2.svg" width="100%" alt="kernel/bpf-next v2: bpftool: Skip cgroups removed during cgroup tree walk"></a>
+<a href="https://github.com/Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire/pull/5"><img src="assets/pr-3.svg" width="100%" alt="Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire #5: Switch sensors to Dryad-style payload and on-device fire alerts"></a>
+<a href="https://github.com/Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire/pull/4"><img src="assets/pr-4.svg" width="100%" alt="Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire #4: Add additional error codes"></a>
+<a href="https://github.com/Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire/pull/2"><img src="assets/pr-5.svg" width="100%" alt="Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire #2: Add location and gateway"></a>
 <!-- LIVE:END -->
