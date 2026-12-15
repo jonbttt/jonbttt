@@ -19,7 +19,7 @@
 <!-- LIVE:START -->
 <img src="assets/stats.svg" width="100%" alt="GitHub stats">
 
-<a href="https://patchwork.kernel.org/project/netdevbpf/patch/20261213-vsock-l2-v2-1-90822a0ee463@gmail.com/"><img src="assets/pr-1.svg" width="100%" alt="kernel/net v2: vsock: account queued skbs to a memory cgroup (2 patches)"></a>
+<a href="https://patchwork.kernel.org/project/netdevbpf/patch/20261215-vsock-l2-v3-1-5baf349c006b@gmail.com/"><img src="assets/pr-1.svg" width="100%" alt="kernel/net v3: vsock: account queued skbs to a memory cgroup (4 patches)"></a>
 <a href="https://patchwork.kernel.org/project/netdevbpf/patch/20261211-vsock-l2-v1-1-762f8b038216@gmail.com/"><img src="assets/pr-2.svg" width="100%" alt="kernel/net v1: vsock/virtio: account TX skbs to the sender’s memcg"></a>
 <a href="https://patchwork.kernel.org/project/netdevbpf/patch/20261209-bpftool-cgroup-tree-enoent-v2-1-db44ef6becfb@gmail.com/"><img src="assets/pr-3.svg" width="100%" alt="kernel/bpf-next v2: bpftool: Skip cgroups removed during cgroup tree walk"></a>
 <a href="https://github.com/Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire/pull/5"><img src="assets/pr-4.svg" width="100%" alt="Bobbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/wildfire #5: Switch sensors to Dryad-style payload and on-device fire alerts"></a>
